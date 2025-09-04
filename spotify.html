@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function play() {
+            let audio = document.getElementById("a1");
+            document.getElementById("a1").src = "saiyara.mp3";
+            audio.play();
+        }
+        function go() {
+            let audio = document.getElementById("a2");
+            document.getElementById("a2").src = "";
+            audio.play();
+        }
+        function click() {
+            let audio = document.getElementById("a3");
+            document.getElementById("a3").src = "Audio.1.mp3";
+            audio.play();
+
+        }
+        function start() {
+            let audio = document.getElementById("a4");
+            document.getElementById("a4").src = "Audio.2.mp3";
+            audio.play();
+            // audio.pause();
+        } 
+          function onpause(id) {
+           let audio=document.getElementById(id)
+            audio.pause()
+          
+        } 
+    </script>
+</head>
+
+<body>
+    <h1 id="h1">Play Music</h1>
+    <audio id="a1"></audio>
+    <img src="/Images/image.png" alt="">
+    <button onclick="play()">Play</button>
+
+    <br><br>
+    <h1 id="h1">Play Music</h1>
+    <audio id="a2"></audio>
+    <img src="/Images/kala.jpg" alt="">
+    <button onclick="go()">go</button>
+    <br><br>
+    <h1 id="h1">Play Music</h1>
+    <audio id="a3"></audio>
+    <img src="/Images/o.jpg" alt="">
+    <button onclick="click()">click</button>
+    <br><br>
+    <h1 id="h1">Play Music</h1>
+    <audio id="a4"></audio>
+    <img src="/Images/kanah.jpg" alt="">
+    <button onclick="start()">start</button>
+    <br><br><button onclick="onpause('a4')">Pause</button>
+</body>
+
+</html>

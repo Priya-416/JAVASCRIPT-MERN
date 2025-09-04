@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #img1{
+            height: 500px;
+            width: 40%;
+        }
+       #img{
+        height: 100px;
+        width: 100%;
+       }
+       
+    </style>
+    <script>
+        function Imagechange1(){
+            document.getElementById("img1").src="/Images/t1.jpg";
+        }
+          function Imagechange2(){
+            document.getElementById("img1").src="/Images/t2.jpg";
+        }
+          function Imagechange3(){
+            document.getElementById("img1").src="/Images/t3.jpg";
+        }
+          function Imagechange4(){
+            document.getElementById("img1").src="/Images/t4.jpg";
+        } 
+       
+    </script>
+</head>
+<body>
+    <img id="img1"   src="/Images/t.jpg" alt="">
+    <br><br>
+    <button onclick="Imagechange1()"><img id="img"  src="/Images/t1.jpg" ></button>
+     <button onclick="Imagechange2()"><img id="img"  src="/Images/t2.jpg" ></button>
+      <button onclick="Imagechange3()"><img id="img"  src="/Images/t3.jpg" ></button>
+       <button onclick="Imagechange4()"><img id="img"  src="/Images/t4.jpg" ></button>
+        <br> 
+
+</body>
+</html>

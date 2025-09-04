@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famous Place</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+        <style>
+            #img1{
+                height: 300px;
+                width: 50%;
+                border: 6px solid black;
+            }
+        </style>
+
+        <script>
+
+        function f1(){
+           document.getElementById("img1").src="/Images/f1.webp";
+            speak('Gateway Of India');
+        }
+         function f2(){
+           document.getElementById("img1").src="/Images/f2.jpg";
+            speak('Golden Temple');
+        }
+         function f3(){
+            document.getElementById("img1").src="/Images/f3.webp";
+            speak('Lotus Temple');
+        }
+         function f4(){
+            document.getElementById("img1").src="/Images/f4.jpg";
+            speak('Taj Mahal');
+        }
+         function f5(){
+            document.getElementById("img1").src="/Images/f5.webp";
+            speak('Hawa Mahal');
+        }
+         function f6(){
+            document.getElementById("img1").src="/Images/f6.jpg";
+            speak('Prayagraj Sangam');
+        }
+         function f7(){
+           document.getElementById("img1").src="/Images/f7.jpg";
+            speak('Kashi Vishwanath');
+        }
+
+
+             function speak(text){
+            const speech=new SpeechSynthesisUtterance(text);
+            speech.lang="en-US";
+            speech.rate=0.5;
+            speechSynthesis.speak(speech);
+            
+        }
+
+
+          
+        </script>
+
+</head>
+
+<body>
+    <h1 style="text-align: center;">Famous places in India</h1>
+    <br>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-4">
+                <button onclick="f1()" type="button" class="btn btn-outline-danger">Gateway Of India</button>
+                <br><br>
+                <button onclick="f2()" type="button" class="btn btn-outline-danger">Golden Temple</button>
+                <br><br>
+                <button onclick="f3()" type="button" class="btn btn-outline-danger">Lotus Temple</button>
+                <br><br>
+                <button onclick="f4()" type="button" class="btn btn-outline-danger">Taj Mahal</button>
+                <br><br>
+                <button onclick="f5()" type="button" class="btn btn-outline-danger">Hawa Mahal</button>
+                <br><br>
+                <button onclick="f6()" type="button" class="btn btn-outline-danger">Prayagraj Sangam</button>
+                <br><br>
+                <button onclick="f7()" type="button" class="btn btn-outline-danger">Kashi Vishwanath</button>
+                <br><br>
+
+            </div>
+            <div class="col-sm-8">
+                <img id="img1" src="" alt="">
+                <br>
+                <br>
+               
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

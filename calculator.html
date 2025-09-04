@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            height: 50px;
+            width: 100px;
+        }
+        #T1{
+        width: 418px;
+        height: 30px;
+        }
+        table{
+            border: 2px solid black;
+            background-color: ;
+        }
+        tr{
+            border: 1px solid black;
+            
+        }
+        td{
+            border: 1px solid black;
+            
+        }
+        input{
+            border: 2px solid black;
+        }
+      
+    </style>
+    <script>
+             function ontap(value){
+          document.getElementById("T1").value+=value;
+             }
+             function  Clear(){
+                document.getElementById("T1").value="";
+             }
+            function Result(){
+                var output=eval(document.getElementById("T1").value);
+               document.getElementById("T1").value=output;
+            }
+    </script>
+</head>
+<body>
+    <h1>Calculator</h1>
+   
+    <table>
+        <tr>
+            <input type="text" id="T1"  disabled>
+            <br><br>
+        </tr>
+        <tr>
+            <td><button onclick="ontap('1')">1</button></td>
+            <td><button  onclick="ontap('2')">2</button></td>
+            <td><button  onclick="ontap('3')">3</button></td>
+            <td><button  onclick="ontap('4')">4</button></td>
+          
+        </tr>
+        <tr>
+             <td><button  onclick="ontap('5')" >5</button></td>
+            <td><button  onclick="ontap('6')">6</button></td>
+            <td><button  onclick="ontap('7')">7</button></td>
+            <td><button  onclick="ontap('8')">8</button></td>
+          
+        </tr>
+        <tr>
+             <td><button  onclick="ontap('9')">9</button></td>
+            <td><button  onclick="ontap('0')">0</button></td>
+            <td><button onclick="ontap('00')">00</button></td>
+            <td><button  onclick="ontap('.')">.</button></td>
+          
+        </tr>
+        <tr>
+             <td><button  onclick="ontap('+')">+</button></td>
+            <td><button  onclick="ontap('-')">-</button></td>
+            <td><button  onclick="ontap('*')">*</button></td>
+            <td><button  onclick="ontap('/')">/</button></td>
+          
+        </tr>
+        <tr>
+             <td><button  onclick="ontap('%')">%</button></td>
+             <td><button  onclick="Result()">=</button></td>
+              <td><button  onclick="Clear()">Ac</button></td>
+        </tr>
+        
+    </table>
+</body>
+</html>

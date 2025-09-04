@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function check(){
+            let a=document.getElementById("t1").value;
+           let b= "You are eligible for voting";
+           let c= "You are not eligible for voting";
+             if(a>=18){
+                          document.getElementById("t2").e=b;
+                          document.getElementById("t2").style.color="Green";
+             }
+              else{
+                document.getElementById("t2").value=c;
+                document.getElementById("t2").style.color="Red";
+              }
+        }
+    </script>
+</head>
+<body id="body">
+    <h1>Check your Elibiblity here</h1>
+    Enter your age: <input type="text" id="t1">
+    <button onclick="check()">Check</button>
+    <br>
+    <br>
+   <input type="text" id="t2">
+</body>
+</html>

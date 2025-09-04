@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            background-color: skyblue;
+            overflow: hidden;
+        }
+
+        .col-sm-6 {
+            height: 400px;
+            width: 600px;
+            /* border: 2px solid black; */
+            margin-right: 20px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            margin-left: 20px;
+            background-color: #f9f9f9;
+            justify-content: center;
+
+            border-radius: 20px;
+
+        }
+
+        button {
+            margin-top: 10px;
+
+        }
+
+        input {
+            border: 2px solid grey;
+            width: 500px;
+        }
+
+        #b1 {
+            width: 150px;
+            margin: 5px;
+        }
+
+        #b2 {
+            width: 500px;
+        }
+    </style>
+    <script>
+        function under() {
+            let a = document.getElementById("t1").value;
+            document.getElementById("t1").style.textDecoration ="underline";
+
+        }
+           function size(){
+            let a = document.getElementById("t1").value;
+             document.getElementById("t1").style.fontSize ="30px";
+           }
+    function refresh(){
+         document.getElementById("t1").value="";
+            
+    
+
+function bold(){
+            let a = document.getElementById("t1").value;
+             document.getElementById("t1").style.fontWeight ="bold";
+           }
+function upper(){
+            let a = document.getElementById("t1").value;
+             document.getElementById("t1").style.textTransform ="uppercase";
+           }
+
+           function Lower(){
+            let a = document.getElementById("t1").value;
+             document.getElementById("t1").style.textTransform ="lowercase";
+           }
+
+           function Italic(){
+            let a = document.getElementById("t1").value;
+             document.getElementById("t1").style.fontStyle ="italic";
+           }
+
+            function capital(){
+            let a = document.getElementById("t1").value;
+             document.getElementById("t1").style.textTransform ="capitalize";
+           }
+           
+
+
+    </script>
+
+
+
+
+</head>
+
+<body>
+    <div class="row">
+        <div class="col-sm-3"></div>
+        <div id="c1" class="col-sm-6">
+            <center> <button type="button" class="btn btn-danger" onclick="refresh()">Refresh</button><br><br>
+                <h4>Style Your Text</h4><br>
+                <input type="text" placeholder="Type your text here" id="t1"><br><br>
+
+                <button id="b1" type="button" class="btn btn-primary" onclick="under()">Underline</button>
+                <button id="b1" type="button" class="btn btn-primary" onclick="size()">Increase Font</button>
+                <button id="b1" type="button" class="btn btn-primary" onclick="bold()">Bold</button><br>
+
+                <button id="b1" type="button" class="btn btn-primary" onclick="upper()">Uppercase</button>
+                <button id="b1" type="button" class="btn btn-primary" onclick="Lower()">Lowercase</button>
+                <button id="b1" type="button" class="btn btn-primary" onclick="Italic()">Italic</button><br>
+                <button id="b2" type="button" class="btn btn-primary" onclick="capital()">Captailize</button><br>
+
+
+            </center>
+        </div>
+        <div class="col-sm-3"></div>
+
+    </div>
+</body>
+
+</html>

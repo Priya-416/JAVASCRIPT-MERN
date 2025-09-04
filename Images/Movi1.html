@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bollywood Movies</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+  <style>
+    #img1 {
+      height: 300px;
+      width: 50%;
+      border: 6px solid black;
+    }
+  </style>
+
+  <script>
+    let audio = null;
+
+    function playSong(src) {
+      if (audio) {
+        audio.pause(); // pehle jo play ho raha tha usse stop karo
+      }
+      audio = new Audio(src);
+      audio.play();
+    }
+
+    function stopSong() {
+      if (audio) {
+        audio.pause();
+        audio.currentTime = 0; // starting pe le aao
+      }
+    }
+
+    function m1() {
+      document.getElementById("img1").src = "/Images/Saiyara.jpg";
+      document.getElementById("Actor").innerHTML = "Actor:- Ahaan Panday and Aneet Padda";
+      document.getElementById("Actor").style.color = "Red";
+      document.getElementById("Dir").innerHTML = "Mohit Suri";
+      document.getElementById("Dir").style.color = "Blue";
+      document.getElementById("Pro").innerHTML = "March 2025";
+      document.getElementById("Pro").style.color = "orange";
+
+          
+        }
+
+    function m2() {
+      document.getElementById("img1").src = "/Images/sholay.jpg";
+      playSong("/Songs/sholay.mp3");
+    }
+
+    function m3() {
+      document.getElementById("img1").src = "/Images/dilwale.jpg";
+      playSong("/Songs/ddlj.mp3");
+    }
+
+    function m4() {
+      document.getElementById("img1").src = "/Images/3idiots.jpg";
+      playSong("/Songs/3idiots.mp3");
+    }
+
+    function m5() {
+      document.getElementById("img1").src = "/Images/kabir.jpg";
+      playSong("/Songs/kabirsingh.mp3");
+    }
+
+    function m6() {
+      document.getElementById("img1").src = "/Images/Zindgi.jpg";
+      playSong("/Songs/znmd.mp3");
+    }
+
+    function m7() {
+      document.getElementById("img1").src = "/Images/Dangal.jpg";
+      playSong("/Songs/dangal.mp3");
+    }
+  </script>
+
+</head>
+
+<body>
+
+  <h1 style="text-align: center;">Bollywood Movies</h1>
+  <br>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-4">
+        <button onclick="m1()" type="button" class="btn btn-outline-danger">Saiyaara</button>
+        <br><br>
+        <button onclick="m2()" type="button" class="btn btn-outline-danger">Sholay</button>
+        <br><br>
+        <button onclick="m3()" type="button" class="btn btn-outline-danger">Dilwale Dulhania Le Jayenge</button>
+        <br><br>
+        <button onclick="m4()" type="button" class="btn btn-outline-danger">3 Idiots</button>
+        <br><br>
+        <button onclick="m5()" type="button" class="btn btn-outline-danger">Kabir Singh</button>
+        <br><br>
+        <button onclick="m6()" type="button" class="btn btn-outline-danger">Zindagi Na Milegi Dobara</button>
+        <br><br>
+        <button onclick="m7()" type="button" class="btn btn-outline-danger">Dangal</button>
+        <br><br>
+
+        <!-- New Stop Button -->
+        <button onclick="stopSong()" type="button" class="btn btn-dark">⏹ Stop Song</button>
+      </div>
+
+      <div class="col-sm-8">
+        <img id="img1" src="" alt="">
+        <br><br>
+        <p id="Actor"></p>
+        <br>
+        <p id="Dir"></p>
+        <br>
+        <p id="Pro"></p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

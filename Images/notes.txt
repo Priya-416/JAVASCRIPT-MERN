@@ -1,0 +1,6 @@
+eligibility
+photo
+task-----3
+                                           choose
+URI:                                           IMAGE,ACTOR,DIRECTOR,PRODUCTION YEAR
+famous place

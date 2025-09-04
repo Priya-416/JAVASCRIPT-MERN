@@ -1,0 +1,81 @@
+<html>
+    <head>
+        <title>JavaScript</title>
+        <style>
+            body{
+                font-family: Arial, sans-serif;
+                padding: 30px;
+                background: #f9f9f9;
+            }
+            #start{
+                padding: 10px 20px;
+                font-size: 18px;
+                background-color: #007b00;
+                color: white;
+                cursor: pointer;
+                border:none;
+
+            }
+            #output{
+               margin-top: 20px;
+               padding: 15px;
+               font-size: 20px;
+               border: 2px dashed #ccc;
+               background-color: #fff;
+               min-height: 100px;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Voice to Text(Speech Recognition)</h2>
+        <button id="start">Start Listening</button>
+        <div id="output" aria-placeholder="Spoken text will appear here..">
+<script>
+    const output=document.getElementById("output");
+    const startBtn=document.getElementById("start");
+
+    // check browser compatibility
+    const speechRecogintion=window.speechRecognition || window.webkitSpeechRecognition;
+
+    if(!SpeechRecognition){
+        output.innerText="Speech Recognition not supported in this browser"
+        startBtn.disabled=true;
+
+    }
+    else{
+        const recognition= new speechRecogintion();
+        recognition.lang='en-Us'
+        recognition.continuous=false;
+        recognition.interimResults=false;
+    
+
+    startBtn.onclick=() =>{
+        recognition.start()
+        startBtn.innerText="Listening....";
+
+    }
+    recognition.onresult=(event) =>{
+        const transcript = event.results[0][0].transcript;
+        output.innerText=transcript;
+        
+       
+        startBtn.innerText="Start Listening";
+    };
+    recognition.onerror=(event)=>{
+        output.innerText="Error:"+event.error;
+        startBtn.innerText="Start Listening";
+    };
+    recognition.onend=()=>{
+        if(startBtn.innerText==="Listening...."){
+            startBtn.innerText="Start Listening";
+
+        }
+    };
+    
+         var text= document.getElementById("output");
+         
+    }
+</script>
+        </div>
+    </body>
+</html>

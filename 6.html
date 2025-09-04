@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swapping Number</title>
+    <script>
+        function Swap(){
+            var a=document.getElementById("T1").value;
+            var b=document.getElementById("T2").value;
+            a=parseFloat(a);
+            b=parseFloat(b);
+        //     // swapping with third varriable
+        //    var c=a;
+        //    a=b;
+        //    b=c;
+        // swapping without third variable
+        a=a+b;
+        b=a-b;
+        a=a-b;
+            document.getElementById("T3").value= a;
+             document.getElementById("T4").value= b;
+             document.getElementById("body").style.backgroundColor="pink";
+        }
+    </script>
+</head>
+<body id="body">
+    <h1>Before Swapping</h1>
+    Enter A Number: <input type="text" id="T1">
+    <br><br>
+    Enter B Number: <input type="text" id="T2">
+    <br><br>
+    <button onclick="Swap()">Swap</button>
+    <br><br>
+    <h1>After Swapping</h1>
+     A Number: <input type="text" id="T3">
+    <br><br>
+     B Number: <input type="text" id="T4">
+
+    
+</body>
+</html>

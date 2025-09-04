@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>WebPage</title>
+        <script>
+            function square(){
+                var a=document.getElementById("T1").value;
+                a=parseFloat(a);
+                var b=a*a;
+                document.getElementById("T2").value=b;
+            }
+             function Cube(){
+                var a=document.getElementById("T1").value;
+                a=parseFloat(a);
+                var b=a*a*a;
+                document.getElementById("T2").value=b;
+            }
+        </script>
+    </head>
+    <body>
+        Enter Any Number : <input type="text" id="T1">
+        <br><br>
+        Result : <input type="text" id="T2">
+        <br><br>
+        <button onclick="square()">square</button>
+         <button onclick="Cube()">Cube</button>
+    </body>
+</html>

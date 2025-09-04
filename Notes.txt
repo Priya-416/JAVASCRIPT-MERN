@@ -1,0 +1,20 @@
+Javascript:
+Javascript is client side language , also we are use server side(Node Js);
+Framework:
+Angular:Typescript
+React:Javascript
+Vue Js:Javascript
+
+
+How To Use Js ? 
+1.Inside Html
+2.Internal <script></script>
+3.External Js extention.Js
+
+
+var,  var a=8  Global Define
+let,  let a=8  Scope Define
+const,
+
+
+

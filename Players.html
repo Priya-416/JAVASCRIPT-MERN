@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Players</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+<style>
+    #img1{
+        height: 400px;
+        width: 50%;
+        border: 6px solid black;
+    }
+</style>
+        <script>
+            function P1(){
+                document.getElementById("img1").src="/Images/p1.jpg";
+                document.getElementById("h4").innerHTML="Virat Kohli";
+                speak('Virat Kohli Batsman');
+                 document.getElementById("pa").innerHTML="Batsman";
+                
+            }
+
+             function P2(){
+                document.getElementById("img1").src="/Images/p2.jpg";
+                document.getElementById("h4").innerHTML="Rohit Sharma";
+                speak('Rohit Sharma Spinner')
+                 document.getElementById("pa").innerHTML="Spinner";
+            }
+               function P3(){
+                document.getElementById("img1").src="/Images/p3.jpg";
+                document.getElementById("h4").innerHTML="Jaspreet Bumrah";
+                 document.getElementById("pa").innerHTML="Batsman";
+                 speak('Jaspreet Bumrah Batsman')
+            }
+              function P4(){
+                document.getElementById("img1").src="/Images/p4.jpg";
+                document.getElementById("h4").innerHTML="KL Rahul";
+                 document.getElementById("pa").innerHTML="Fast Baller";
+                 speak('K L Rahul Fast Baller')
+            }
+            function P5(){
+                document.getElementById("img1").src="/Images/p5.jpg";
+                document.getElementById("h4").innerHTML="Surya Kumar Yadav";
+                 document.getElementById("pa").innerHTML="Fast Baller";
+                  speak('Surya Kumar Yadav Fast Baller')
+            }
+
+              function P6(){
+                document.getElementById("img1").src="/Images/p6.webp";
+                document.getElementById("h4").innerHTML="Ishaan Kishan";
+                 document.getElementById("pa").innerHTML="Fast Baller";
+                  speak('Ishaan Kishan Fast Baller')
+            }
+
+                function P7(){
+                document.getElementById("img1").src="/Images/p7.jpg";
+                document.getElementById("h4").innerHTML="Kuldeep Yadav";
+                 document.getElementById("pa").innerHTML="Batsman";
+                  speak('Kuldeep Yadav Batsman')
+            }
+             function P8(){
+                document.getElementById("img1").src="/Images/p8.jpg";
+                document.getElementById("h4").innerHTML="Md.Siraaj";
+                 document.getElementById("pa").innerHTML="Batsman";
+                  speak('Mohammad Siraj Batsman')
+            }
+
+  function speak(text){
+            const speech=new SpeechSynthesisUtterance(text);
+            speech.lang="en-US";
+            speech.rate=0.5;
+            speechSynthesis.speak(speech);
+            
+        }
+
+
+
+        </script>
+
+
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-4">
+                <button onclick="P1()" type="button" class="btn btn-outline-danger">Virat Kohli</button>
+                <br><br>
+                <button onclick="P2()" type="button" class="btn btn-outline-danger" >Rohit Sharma</button>
+                <br><br>
+                <button onclick="P3()" type="button" class="btn btn-outline-danger" >Jaspreet Bumrah</button>
+                <br><br>
+                <button onclick="P4()" type="button" class="btn btn-outline-danger" >KL Rahul</button>
+                <br><br>
+                <button onclick="P5()" type="button" class="btn btn-outline-danger" >Surya Kumar Yadav</button>
+                <br><br>
+                <button onclick="P6()" type="button" class="btn btn-outline-danger" >Ishaan Kishan</button>
+                <br><br>
+                <button onclick="P7()" type="button" class="btn btn-outline-danger" >Kuldeep Yadav</button>
+                <br><br>
+                <button onclick="P8()" type="button" class="btn btn-outline-danger" >Md.Siraaj</button>
+                <br><br>
+                
+               
+
+            </div>
+            <div class="col-sm-8">
+                 <img id="img1" src="" alt="">
+                 <br>
+                 <br>
+                 <h4 id="h4"></h4>
+              
+               
+                 <p id="pa"></p>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+</body>
+
+</html>

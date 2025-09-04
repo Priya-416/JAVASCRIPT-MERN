@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famous Place</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+        <style>
+            #img1{
+                height: 300px;
+                width: 50%;
+                border: 6px solid black;
+            }
+        </style>
+
+        <script>
+       
+
+        function m1(){
+           document.getElementById("img1").src="/Images/f1.webp";
+            document.getElementById("Actor").innerHTML=" Actor:- Ahaan Panday and Aneet Padda";
+            document.getElementById("Actor").style.color="Red";
+            document.getElementById("Dir").innerHTML="Mohit Suri";
+             document.getElementById("Actor").style.color="Blue";
+            document.getElementById("Pro").innerHTML="March 2025";
+             document.getElementById("Actor").style.color="orange";
+        }
+         function f2(){
+           document.getElementById("img1").src="/Images/f2.jpg";
+           
+        }
+         function f3(){
+            document.getElementById("img1").src="/Images/f3.webp";
+           
+        }
+         function f4(){
+            document.getElementById("img1").src="/Images/f4.jpg";
+           
+        }
+         function f5(){
+            document.getElementById("img1").src="/Images/f5.webp";
+          
+        }
+         function f6(){
+            document.getElementById("img1").src="/Images/f6.jpg";
+           
+        }
+         function f7(){
+           document.getElementById("img1").src="/Images/f7.jpg";
+           
+        }
+
+
+        
+
+          
+        </script>
+
+</head>
+
+<body>
+    
+    <h1 style="text-align: center;">Bollywood Movies</h1>
+    <br>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-4">
+                <button onclick="m1()" type="button" class="btn btn-outline-danger">Saiyaara</button>
+                <br><br>
+                <button onclick="m2()" type="button" class="btn btn-outline-danger">Sholay</button>
+                <br><br>
+                <button onclick="m3()" type="button" class="btn btn-outline-danger">Dilwale Dulhania Le Jayenge</button>
+                <br><br>
+                <button onclick="m4()" type="button" class="btn btn-outline-danger">3 Idiots</button>
+                <br><br>
+                <button onclick="m5()" type="button" class="btn btn-outline-danger">Kabir Singh</button>
+                <br><br>
+                <button onclick="m6()" type="button" class="btn btn-outline-danger">Zindagi Na Milegi Dobara</button>
+                <br><br>
+                <button onclick="m7()" type="button" class="btn btn-outline-danger">Dangal</button>
+                <br><br>
+
+            </div>
+            <div class="col-sm-8">
+                <img id="img1" src="" alt="">
+                <br>
+                <br>
+                <p id="Actor"></p>
+                <br>
+                <p id="Dir"></p>
+               <br>
+               <p id="Pro"></p>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>
